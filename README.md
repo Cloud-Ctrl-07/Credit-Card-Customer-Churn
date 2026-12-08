@@ -5,14 +5,10 @@ This project was inspired by the research paper [arXiv:2208.10916](https://arxiv
 
 I also chose not to compare multiple machine learning models here. The main focus was understanding **causal inference**—moving past correlation to see what actually drives churn and what realistic changes can prevent it. Causal inference is still a concept I am actively learning and wrapping my head around, so this notebook is my hands-on attempt to apply it step by step.
 
----
-
 ## Project Structure
 - `churn.ipynb` — Full walkthrough: data cleaning, EDA, feature engineering, causal discovery, causal inference, modeling, and counterfactuals.
 - `credit_card_churn.csv` — Credit card customer dataset (`10,127` rows, `23` columns; `83.9%` existing vs. `16.1%` churned).
 - `notears/` — Local implementation of the NOTEARS causal discovery algorithm.
-
----
 
 ## Workflow & Key Findings
 
