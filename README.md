@@ -33,8 +33,6 @@ I also chose not to compare multiple machine learning models here. The main focu
 - Trained a single balanced `RandomForestClassifier` (`0.9858` ROC-AUC; `0.86` precision and `0.84` recall on churned customers).
 - Used `dice-ml` (`method="genetic"`) with demographics locked (`Customer_Age`, `Gender`, `Education_Level`, `Marital_Status`, `Income_Category`, etc.) to find minimal, actionable changes that flip a predicted churner (`1`) to stay (`0`)—mainly increasing `Total_Trans_Ct` and reducing `Months_Inactive_12_mon`.
 
----
-
 ## Tech Stack
 - `pandas`, `numpy`, `matplotlib`, `seaborn`
 - `notears`, `pgmpy`, `networkx`, `scipy`
